@@ -15,7 +15,7 @@ Awesome. We have a few simple rules.
 
 ### Community & Support
 
-Join the conversation on our (fictional) **[Discord Server](https://discord.com)**.
+Join the conversation on our **[Discord Server](https://discord.com)**.
 
 ### Lead Maintainer
 
