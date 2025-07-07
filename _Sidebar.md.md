@@ -1,9 +1,9 @@
 ### Navigation
 
 *   [Home](Home)
-*   [About the Framework](About-the-Framework)
-*   [API Reference](API-Reference)
-*   [Contact & Contribution](Contact-&-Contribution)
+*   [About the Framework](About the Framework)
+*   [API Reference](API Reference)
+*   [Contact & Contribution](Contact & Contribution)
 
 ---
 
