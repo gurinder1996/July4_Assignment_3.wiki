@@ -2,7 +2,7 @@
 
 ### Got a Bug? Found a Flaw?
 
-Don't cry about it. Report it. All bug reports should be filed via the **[GitHub Issues](https://github.com/YOUR_USERNAME/July4_Assignment_3/issues)** tab. Please provide detailed steps to reproduce the issue.
+Don't cry about it. Report it. All bug reports should be filed via the **[GitHub Issues](https://github.com/gurinder1996/July4_Assignment_3/issues)** tab. Please provide detailed steps to reproduce the issue.
 
 ### Want to Contribute?
 
@@ -19,5 +19,5 @@ Join the conversation on our **[Discord Server](https://discord.com)**.
 
 ### Lead Maintainer
 
-For urgent security vulnerabilities or partnership inquiries, you can reach out to the project lead, **Gurinder Singh**, via his **[GitHub Profile](https://github.com/gurinder-saini)**.
+For urgent security vulnerabilities or partnership inquiries, you can reach out to the project lead, **Gurinder Singh**, via his **[GitHub Profile](https://github.com/gurinder1996)**.
 
