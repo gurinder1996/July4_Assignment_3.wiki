@@ -10,5 +10,5 @@ Because when it comes to building powerful, open-source voice AI, we're the auth
 
 -   **[About the Framework](About-the-Framework):** Understand the philosophy behind the project.
 -   **[Installation Guide](Installation-Guide):** The nitty-gritty steps to get up and running.
--   **[API Reference (YOU_DECIDE page)](API-Reference):** A deep dive into the core API endpoints.
+-   **[API Reference](API-Reference):** A deep dive into the core API endpoints.
 -   **[Contact & Contribution](Contact-&-Contribution):** How to get help or join the revolution.
